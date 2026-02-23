@@ -1,0 +1,38 @@
+body {
+  margin: 0px;
+  color: #82a5ca;
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+
+}
+
+#hero {
+  background-image: url("image/giphy.gif");
+  background-size: cover;
+  padding: 10px 0px 40px 0px;
+}
+
+#main-logo {
+  width: 150;
+}
+
+.orbitron-main {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-shadow: 0px 0px 5px black;
+}
+
+.btn {
+  padding: 3px 12px ;
+  background: white;
+  border: none;
+  font-family: "Orbitron", sans-serif;
+  color: #82a5ca;
+  font-weight: 800;
+}
+
+.exp {
+  border-bottom: 4px solid white;
+}
